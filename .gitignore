@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+
+# Virtual Environment - DO NOT COMMIT
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Testing files
+test_*.py
+*_test.py
+RUN_ALL_TESTS.py
+HOW_TO_TEST.md
+example_usage.py
+verification_reports/
+
+# Temporary directories
+features_t2_test/
+features_t2_temp/
+models/funding_test/
+models/unified_test/
+
+# Junk
+junk/
+more_junk/
+*_backup/
+*.bak
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data - too large for git (stored separately)
+../DATA/
+DATA/
+data/
+*.csv.gz
+
+# Models - DO NOT COMMIT (too large, regenerated from training)
+models/
+**/*.pkl
+**/*.h5
+*.keras
+
+# Temporary results
+res/
+res_2/
+features_t2_backup/
+
+# Documentation we don't need
+T2_FIX_SUMMARY.md
+T2_REGIME_CHANGE_FIX.md
+T2_FINAL_IMPROVEMENTS.md
+UNIFIED_MODEL_SUMMARY.md
+EDA_DOCUMENTATION.md
+IMPLEMENTATION_SUMMARY.md
+CLEANUP_SUMMARY.md
+ARCHITECTURE_SUMMARY.md
+
+# KEEP: Core code, eda/, results_t1/, results_t2/, features_t2/ with metrics and plots

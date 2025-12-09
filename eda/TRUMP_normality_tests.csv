@@ -1,0 +1,5 @@
+,series,n_samples,jarque_bera_statistic,jarque_bera_pvalue,jarque_bera_normal,anderson_statistic,anderson_critical_15%,anderson_critical_10%,anderson_critical_5%,anderson_critical_2.5%,anderson_critical_1%,anderson_normal_5%,dagostino_statistic,dagostino_pvalue,dagostino_normal,skewness,kurtosis,interpretation
+spread,spread,44620,842039798.3388433,0.0,False,8754.906236201641,0.576,0.656,0.787,0.918,1.092,False,104157.04635279617,0.0,False,-23.42288942059727,671.3553156004319,Not normal (all tests agree)
+spread_bps,spread_bps,44620,809700772.6104069,0.0,False,9924.928115030394,0.576,0.656,0.787,0.918,1.092,False,104545.07721545687,0.0,False,-23.675333412328005,658.2370659453775,Not normal (all tests agree)
+funding_rate,funding_rate,44620,79480085.95095249,0.0,False,9911.843776758695,0.576,0.656,0.787,0.918,1.092,False,80659.19642039071,0.0,False,-13.566540167760916,204.9736040433707,Not normal (all tests agree)
+log_ret,log_ret,44605,34551441809.87469,0.0,False,4291.134521062733,0.576,0.656,0.787,0.918,1.092,False,124512.2854171881,0.0,False,35.270503292151595,4311.10704217688,Not normal (all tests agree)
